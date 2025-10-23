@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Vehículo</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Formulario de Vehículo</h1>
+        
+        <h2>Agregar Vehículo</h2>
+        <form id="addForm">
+            <label for="placa">Placa:</label>
+            <input type="text" id="placa" name="placa" required><br><br>
+            
+            <label for="modelo">Modelo:</label>
+            <input type="text" id="modelo" name="modelo" required><br><br>
+            
+            <label for="color">Color:</label>
+            <input type="text" id="color" name="color" required><br><br>
+            
+            <label for="puertas">Puertas:</label>
+            <input type="number" id="puertas" name="puertas" required><br><br>
+            
+            <button type="submit">Agregar Vehículo</button>
+        </form>
+
+        <h2>Actualizar Vehículo</h2>
+        <form id="updateForm">
+            <label for="updateId">ID del Vehículo:</label>
+            <input type="number" id="updateId" name="updateId" required><br><br>
+            
+            <label for="updatePlaca">Placa:</label>
+            <input type="text" id="updatePlaca" name="updatePlaca" required><br><br>
+            
+            <label for="updateModelo">Modelo:</label>
+            <input type="text" id="updateModelo" name="updateModelo" required><br><br>
+            
+            <label for="updateColor">Color:</label>
+            <input type="text" id="updateColor" name="updateColor" required><br><br>
+            
+            <label for="updatePuertas">Puertas:</label>
+            <input type="number" id="updatePuertas" name="updatePuertas" required><br><br>
+            
+            <button type="submit">Actualizar Vehículo</button>
+        </form>
+
+        <h2>Consultar Vehículo</h2>
+        <form id="getForm">
+            <label for="getId">ID del Vehículo:</label>
+            <input type="number" id="getId" name="getId" required><br><br>
+            <button type="submit">Obtener Vehículo</button>
+        </form>
+
+        <div id="vehiculoDetails" class="vehiculoDetails">
+            <h3>Detalles del Vehículo</h3>
+            <p id="details"></p>
+        </div>
+
+        <h2>Todos los Vehículos</h2>
+        <div id="vehiculosList">
+            <p>Cargando vehículos...</p>
+        </div>
+    </div>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
